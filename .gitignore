@@ -1,0 +1,5 @@
+google_images.zip
+
+# model files
+models/**/*.ckpt
+models/**/*.zip
