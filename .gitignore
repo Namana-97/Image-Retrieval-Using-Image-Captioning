@@ -3,3 +3,4 @@ google_images.zip
 # model files
 models/**/*.ckpt
 models/**/*.zip
+.DS_Store
